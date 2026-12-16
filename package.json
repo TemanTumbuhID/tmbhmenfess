@@ -1,0 +1,8 @@
+{
+  "name": "bot-pesan-anonim",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": { "deploy": "node deploy-commands.js", "start": "node index.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "discord.js": "^14.16.0", "dotenv": "^16.4.0", "googleapis": "^144.0.0" }
+}
